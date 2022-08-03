@@ -1,1 +1,1 @@
-Welcome to the lais-video wiki!
+Espacio en línea para conocer a detalle la propuesta hecha desde el [Laboratorio Audiovisual de Investigación Social](http://lais.mora.edu.mx/)
